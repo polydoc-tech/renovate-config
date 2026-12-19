@@ -91,4 +91,4 @@ jobs:
           node scripts/check-custom-managers.mjs "${dirs[@]}"
 
   guard:
-    uses: polydoc-tech/.github/.github/workflows/guard.yml@f965127030d3124e119f4bd012e32f0768de2441 # main
+    uses: polydoc-tech/.github/.github/workflows/guard.yml@109e3520d3e62122085e4a87e626e6f23185597f # main
