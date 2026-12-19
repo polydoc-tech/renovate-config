@@ -1,15 +1,17 @@
 # Agent rules for the PolyDoc connectors and tools
 
 <!--
-The same file, byte for byte, in every polydoc-tech repo. To change it, edit the copy in
-polydoc-tech/.github and copy it over the others in the same pass.
+The same file, byte for byte, in every polydoc-tech repo. To change it, follow "A change here,
+and the repos that pin it" in the README of polydoc-tech/.github: every other repo takes the new
+copy first, and polydoc-tech/.github merges last.
 -->
 
-This repo is one of the public polydoc-tech repos that put the PolyDoc API (PDF, screenshot and
-e-invoice generation) in front of users: the MCP server, the connectors for automation
-platforms, and the shared configuration in `polydoc-tech/.github` and
-`polydoc-tech/renovate-config`. These rules bind every change in any of them, whoever or
-whatever makes it.
+This repo is one of the public polydoc-tech repos. Most of them put the PolyDoc API (PDF,
+screenshot and e-invoice generation) in front of users: the MCP server and the connectors for
+automation platforms. The others do not call the API, such as the shared configuration in
+`polydoc-tech/.github` and `polydoc-tech/renovate-config`. These rules bind every change in any
+of them, whoever or whatever makes it. A rule about the API or about e-invoices binds the repos
+that call the API.
 
 ## Claim only what is true today
 
@@ -45,4 +47,5 @@ whatever makes it.
   guard checks both.
 - In a repo with a version, a version change adds a `## X.Y.Z - YYYY-MM-DD` heading to
   `CHANGELOG.md` in the same pull request. CI checks that the heading exists for the version
-  in the manifest. A release is a `vX.Y.Z` tag on `main`.
+  in the manifest. In a repo whose CI releases on a tag, a release is a `vX.Y.Z` tag on
+  `main`.
